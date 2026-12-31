@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://satrobix.vercel.app/sitemap.xml
