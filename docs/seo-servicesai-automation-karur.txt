@@ -1,0 +1,33 @@
+• /services/ai-automation-karur
+• /services/software-iot-development
+• /internships-courses-karur
+• /innovation-lab-aerospace
+
+4. Technical & Media Optimization
+
+• Image Alt Text: Ensure all images (like your model rocket tests and workbench photos) have descriptive alt text. Example: "SATROBIX hardware team holding Smart India Hackathon 2025 certificates in Karur".
+• Local Schema Markup: Add LocalBusiness and EducationalOrganization JSON-LD schema to your site header with your Karur address, contact details, and service areas.
+• Internal Linking: Link directly from your Achievements section (e.g., SIH 2025 hardware) to your Embedded Systems & IoT service page to build topical authority.
+
+Part 3: Off-Page SEO Optimization (Authority & Local Reach)
+
+1. Local SEO (Dominating Karur & Tamil Nadu)
+
+• Google Business Profile (GBP): Claim and verify your profile under categories like Software Company, Engineering Consultant, and Training Centre.
+• Local Citations: List SATROBIX with consistent Name, Address, and Phone number (NAP) on Justdial, IndiaMART, Sulekha, Clutch, and GoodFirms.
+• Student & Client Reviews: Ask internship alumni and startup clients to leave Google reviews mentioning specific keywords (e.g., "best IoT internship in Karur" or "great Flutter app developers").
+
+2. Authority & PR Backlinks
+
+• Hackathon & College PR: Reach out to the media cells of the colleges involved in your Smart India Hackathon 2025 run and student outreach programs. Ask them to link back to satrobix.com in their event recaps.
+• Local News Features: Pitch your model rocket tests and aerospace innovation lab in Karur to regional tech blogs and Tamil Nadu editions of local newspapers.
+
+3. Technical Content & Community Signals
+
+• GitHub & Open Source: Publish sample firmware, PCB schematics, or lightweight AI tools from your Innovation Lab on GitHub with links back to your site.
+• YouTube SEO: Upload your 4 Innovation Lab test films (Liftoff, Field view, Before flight, Launch pad) to YouTube with detailed descriptions, timestamps, and links to your courses/services, then embed them on your website.
+
+Would you like me to:
+• Write the JSON-LD Schema code for your homepage
+• Draft optimized copy for one of your individual service pages
+• Create a keyword list targeting clients vs. students in Tamil Nadu?
