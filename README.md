@@ -1,40 +1,130 @@
 # SATROBIX
 
-The website in `dist/` is ready to serve as a static site. It includes the four rocket test films, the photo archive, both logo sizes, the 3D scene and local fonts. No install or build step is needed.
+<div align="center">
 
-## Local preview
+**AI · Software · Aerospace Engineering**
 
-Run this command from the unzipped folder and visit http://localhost:8000 in a browser.
+A modern, fast, and fully responsive static website for SATROBIX, built with plain HTML, CSS, JavaScript, and locally bundled assets.
 
-```sh
+[Live site](https://satrobix.vercel.app/) · [Project repository](https://github.com/Guru-CodesAI/SATROBIX)
+
+</div>
+
+---
+
+## ✨ Overview
+
+SATROBIX showcases engineering projects, internships, courses, media, and team achievements in a focused single-page experience.
+
+- Responsive desktop, tablet, and mobile layouts
+- Interactive project gallery and achievement filters
+- On-demand rocket test film playback
+- Animated 3D satellite and Earth visualization
+- Locally hosted fonts and optimized media
+- SEO, Open Graph, Twitter Card, and structured metadata
+- No runtime dependencies or build step
+
+## 🚀 Quick Start
+
+### Requirements
+
+- Python 3
+- A modern browser
+
+### Preview locally
+
+```bash
 python -m http.server 8000 --directory dist
 ```
 
-For Vercel, use the Other preset, leave the build command empty and set the output directory to `dist`. For any static host, publish only the contents of `dist/`. Keep the original folder structure and enable byte-range responses for MP4 seeking.
+Open <http://localhost:8000>.
 
-## Editing the site
+## 📁 Project Structure
 
-- Edit section text, links, video descriptions and team cards in `dist/index.html`. Use `dist/style.css` for the colours, typography, responsive breakpoints and animation.
-- The original logo is in `dist/media/satrobix.webp`. The navigation uses a smaller version and the favicon is a PNG. The circular frames are CSS.
-- All ten enquiry buttons open the SATROBIX [Google Form](https://forms.gle/ygKxfkXN6jQgqt5dA) on demand. The markup also includes a direct link for visitors without JavaScript. The Google-hosted form handles responses and confirmation. Email remains available using the Email instead button.
-- Edit the `satrobix-forms` configuration in `dist/index.html` to change the responder URL. Use a full Google Forms `viewform` address. Update the no-script link if you replace the form. The optional `internship` value is empty. Visitors select a topic inside Google Forms. For automatic topic selection, supply a pre-filled link from that same form with only Internship selected.
-- `dist/enquiry.js` handles mobile dialog controls and topic-based email routing. The email fallback copies the message locally. Paste it into your email app to send. To revert to email-only, clear the responder value and remove the no-script link.
-- The four MP4s in `dist/lab/` are optimised 540 × 960 copies with audio. Each card uses a WebP still. The hosted page attaches a single video source when the visitor chooses a film. The close button releases the source.
-- `dist/gallery.js` handles the achievement filters, photo viewer and project links. `dist/interactions.js` handles the video player, scroll progress, section reveals and pointer tilt.
-- `dist/model.js` renders a 3D mesh and a moving projection of Earth. Drag the satellite or use its arrow keys. Home resets the view. Pause stops automatic motion. The renderer stops drawing outside the viewport and when the tab is hidden.
+```text
+SATROBIX/
+├── dist/
+│   ├── index.html          # Page content and metadata
+│   ├── style.css           # Theme, layout, and animations
+│   ├── *.js                # Interactions and 3D rendering
+│   ├── media/              # Logos and gallery imagery
+│   ├── lab/                # Rocket test films and posters
+│   ├── robots.txt
+│   └── sitemap.xml
+├── tools/
+│   ├── compile.cjs         # Compiles the satellite mesh
+│   ├── portable.py         # Creates a single-file edition
+│   └── three.cjs           # Local Three.js distribution
+├── vercel.json             # Vercel static deployment settings
+└── README.md
+```
 
-## Optional rebuilds
+## 🛠️ Editing
 
-The mesh is already compiled. After changing the satellite geometry in `tools/compile.cjs`, run `node tools/compile.cjs` to regenerate `dist/spacecraft.js`. The build uses a local Three.js distribution. The browser only loads the compiled geometry and renderer.
+| Area | Files |
+| --- | --- |
+| Page content, links, cards, and SEO | `dist/index.html` |
+| Visual theme and responsive design | `dist/style.css` |
+| Gallery and media interactions | `dist/gallery.js`, `dist/interactions.js` |
+| Enquiry and email behavior | `dist/enquiry.js` |
+| 3D model and Earth rendering | `dist/model.js`, `dist/spacecraft.js` |
 
-For a portable single-file edition, run `python tools/portable.py`. The resulting `SATROBIX.html` includes the four MP4s, images, fonts and scripts. Open it directly in a modern browser. Use the split files for hosting so visitors can load only the recordings they select.
+## 🎬 Optional Tools
 
-## Credits
+The published site is already compiled and ready to serve.
 
-NASA Blue Marble Earth imagery by Reto Stöckli, NASA Goddard Space Flight Center. See the attribution in the site footer. The font and Three.js licence texts are included with their respective files. The logo, test recordings and gallery materials were supplied for SATROBIX.
+Rebuild the satellite geometry:
 
-## Search and sharing
+```bash
+node tools/compile.cjs
+```
 
-The canonical URL for the single page is https://satrobix.vercel.app/. The title, summary, Open Graph tags, X card and Schema.org data live in `dist/index.html`. When changing team information, edit both the visible cards and the corresponding members in the JSON-LD. The site uses the official SATROBIX artwork for link previews.
+Create a portable single-file edition:
 
-Keep `robots.txt` and `sitemap.xml` at the root of the published site. Only the home page is listed since all sections share that document. If the public domain changes, update the URL throughout `index.html`, `robots.txt` and `sitemap.xml` and rebuild the portable file. The private preview is for review. Search engines need access to the public deployment.
+```bash
+python tools/portable.py
+```
+
+This creates `SATROBIX.html`, containing the bundled site assets.
+
+## ☁️ Deploy with Vercel
+
+The repository includes `vercel.json` configured for the static `dist/` directory.
+
+1. Import `Guru-CodesAI/SATROBIX` into Vercel.
+2. Leave the build command empty.
+3. Set the output directory to `dist`.
+4. Deploy.
+
+Alternatively, deploy from the repository root:
+
+```bash
+npx vercel
+```
+
+For Vercel production deployment:
+
+```bash
+npx vercel --prod
+```
+
+## 🌐 Hosting Notes
+
+- Publish the contents of `dist/`, or deploy with the included Vercel configuration.
+- Keep `robots.txt` and `sitemap.xml` at the published site root.
+- Enable byte-range responses on static hosts so MP4 seeking works correctly.
+- The canonical public URL is currently <https://satrobix.vercel.app/>.
+
+## 🙏 Credits
+
+- Earth imagery: NASA Blue Marble by Reto Stöckli, NASA Goddard Space Flight Center
+- Satellite, test recordings, gallery assets, and branding: SATROBIX
+- Font and Three.js license texts are included with their respective assets
+
+---
+
+<div align="center">
+
+Made for SATROBIX
+
+</div>
